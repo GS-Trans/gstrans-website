@@ -33,7 +33,7 @@ const sections = [
 		title: "Location",
 		body: [
 			"Customer app: with your permission, we use your phone's location to fill in your pickup place and show places near you. You can refuse and type the address instead.",
-			"Driver app: we collect the driver's location when they open the app or are online, to offer nearby loads, and during a trip, to guide them and show progress to the customer. During a trip this continues even when the driver app is in the background, for example while Google Maps is open. The phone shows a notification or location indicator while this is happening.",
+			"Driver app: we collect the driver's location when they open the app or are online, to offer nearby loads, and during a trip, to guide them and show progress to the customer. While the driver is online or on a trip, this continues even when the driver app is in the background, for example while Google Maps is open. The phone shows a notification or location indicator while this is happening.",
 			"You can change location permission at any time in your phone's settings. A driver who turns it off may not be able to receive or complete trips.",
 		],
 	},
