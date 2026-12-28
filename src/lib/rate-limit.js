@@ -1,46 +1,37 @@
 /**
- * Simple in-memory rate limiter for API routes.
- * Limits requests per IP address within a time window.
+ * Simple in-memory limiter for the API routes. Every running copy of the server
+ * counts for itself, so this slows abuse down but does not stop a large attack.
  */
 
-const rateLimitMap = new Map();
+const counters = new Map();
 
 // Clean up expired entries every 5 minutes
 setInterval(() => {
 	const now = Date.now();
-	for (const [key, value] of rateLimitMap) {
-		if (now - value.firstRequest > value.windowMs) {
-			rateLimitMap.delete(key);
-		}
+	for (const [key, value] of counters) {
+		if (now > value.until) counters.delete(key);
 	}
-}, 5 * 60 * 1000);
+}, 5 * 60 * 1000).unref?.();
 
 /**
- * @param {Request} request
- * @param {Object} options
- * @param {number} options.limit - Max requests per window (default: 5)
- * @param {number} options.windowMs - Window in milliseconds (default: 60000 = 1 min)
- * @returns {{ success: boolean, remaining: number }} 
+ * Counts one use of `key`.
+ * @returns {boolean} false once `limit` uses are passed within `windowMs`
  */
-export function rateLimit(request, { limit = 5, windowMs = 60 * 1000 } = {}) {
-	const ip = request.headers.get("x-forwarded-for")?.split(",")[0]?.trim()
-		|| request.headers.get("x-real-ip")
-		|| "unknown";
-
-	const key = `${ip}`;
+export function allow(key, limit, windowMs) {
 	const now = Date.now();
-	const record = rateLimitMap.get(key);
-
-	if (!record || now - record.firstRequest > windowMs) {
-		rateLimitMap.set(key, { count: 1, firstRequest: now, windowMs });
-		return { success: true, remaining: limit - 1 };
+	const record = counters.get(key);
+	if (!record || now > record.until) {
+		counters.set(key, { count: 1, until: now + windowMs });
+		return true;
 	}
-
 	record.count++;
+	return record.count <= limit;
+}
 
-	if (record.count > limit) {
-		return { success: false, remaining: 0 };
-	}
-
-	return { success: true, remaining: limit - record.count };
+/**
+ * The visitor's address. The platform in front of us adds it as the last entry;
+ * everything before it can be made up by the visitor.
+ */
+export function callerIp(request) {
+	return request.headers.get("x-forwarded-for")?.split(",").at(-1)?.trim() || "unknown";
 }

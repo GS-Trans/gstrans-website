@@ -2,18 +2,8 @@
 import ButtonPrimary from "@/components/shared/buttons/ButtonPrimary";
 import ReactNiceSelect from "@/components/shared/Inputs/ReactNiceSelect";
 import { company } from "@/content/gstrans";
+import { CONTACT_TOPICS } from "@/lib/contact-topics";
 import { useState } from "react";
-
-const CONTACT_TOPICS = [
-	{ value: "0", optionName: "Choose a topic" },
-	{ value: "local", optionName: "Local Cargo Transport" },
-	{ value: "intercity", optionName: "Inter-City Freight" },
-	{ value: "express", optionName: "Express Delivery" },
-	{ value: "business", optionName: "Business Solutions (Monthly Plans)" },
-	{ value: "franchise", optionName: "Franchise / Dealership" },
-	{ value: "support", optionName: "Customer Support" },
-	{ value: "other", optionName: "Other" },
-];
 
 const Contact3 = () => {
 	const [selectedTopic, setSelectedTopic] = useState("");
