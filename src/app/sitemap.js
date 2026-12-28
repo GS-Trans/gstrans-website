@@ -118,6 +118,12 @@ export default function sitemap() {
 			priority: 0.3,
 		},
 		{
+			url: `${baseUrl}/refund-and-cancellation-policy`,
+			lastModified: currentDate,
+			changeFrequency: 'yearly',
+			priority: 0.3,
+		},
+		{
 			url: `${baseUrl}/estimate`,
 			lastModified: currentDate,
 			changeFrequency: 'monthly',

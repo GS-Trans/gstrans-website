@@ -1,3 +1,4 @@
+import Link from "next/link";
 import LegalPage from "./LegalPage";
 
 const sections = [
@@ -48,6 +49,13 @@ const sections = [
 			"After pickup, please contact us. A fair charge may apply for the distance travelled, waiting or returning the goods.",
 			"We may cancel a booking for safety, prohibited goods, wrong details, suspected fraud, legal reasons or if no suitable vehicle is available.",
 			"If you paid for a service that was not provided, or were charged twice, contact us with your booking number. We will check it and return the amount due to you, normally to the way you paid.",
+			<>
+				Our{" "}
+				<Link href="/refund-and-cancellation-policy">
+					Refund and Cancellation Policy
+				</Link>{" "}
+				explains the details.
+			</>,
 		],
 	},
 	{
@@ -138,7 +146,7 @@ const sections = [
 const TermsAndConditionsPrimary = () => (
 	<LegalPage
 		title="Terms & Conditions"
-		updated="December 27, 2026"
+		updated="December 28, 2026"
 		intro="These terms apply when you use the GS Trans customer app, driver app and website, run by Gamma Smart Trans Pvt Ltd. By creating an account, making a booking or accepting a trip, you agree to them."
 		summary="Give correct details, send only legal and well-packed goods, pay the agreed fare, treat people with respect, and contact us if something goes wrong."
 		sections={sections}

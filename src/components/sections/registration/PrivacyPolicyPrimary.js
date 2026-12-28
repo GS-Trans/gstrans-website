@@ -75,7 +75,7 @@ const sections = [
 				"Google: maps and address search, notifications, and the cloud servers that run our service.",
 				"MSG91: sending the OTP by SMS.",
 				"OpenStreetMap: finding the address of a place when needed.",
-				"Payment companies, such as Razorpay, when you use an online payment offered in the app. They handle your card or UPI details; we never receive your full card number or PIN.",
+				"Payment companies, such as PhonePe or Razorpay, when you use an online payment offered in the app. They handle your card or UPI details; we never receive your full card number or PIN.",
 				"An artificial intelligence provider, such as Google, if an AI assistant is offered in the app and you choose to use it.",
 				"Vercel, which hosts our website, and our email provider, which delivers website form messages.",
 				"Insurers, auditors and professional advisers, when needed.",
@@ -142,7 +142,7 @@ const sections = [
 const PrivacyPolicyPrimary = () => (
 	<LegalPage
 		title="Privacy Policy"
-		updated="December 26, 2026"
+		updated="December 28, 2026"
 		intro="This policy explains what personal information GS Trans, run by Gamma Smart Trans Pvt Ltd, collects when you use our customer app, driver app and website, why we need it, and the choices you have."
 		summary="We collect what we need to move your goods, pay drivers and keep everyone safe. We do not sell your personal information. You can ask us to show, correct or delete it."
 		sections={sections}

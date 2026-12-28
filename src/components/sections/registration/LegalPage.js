@@ -5,9 +5,10 @@ const grievanceOfficer = {
 	email: "ravikumar@gstrans.in",
 };
 
-// Shared layout for the Privacy Policy and the Terms & Conditions.
-// Each section is { id, title, body }, where a body item is a paragraph
-// (string) or a bulleted list (array of strings).
+// Shared layout for the Privacy Policy, the Terms & Conditions and the
+// Refund & Cancellation Policy. Each section is { id, title, body }, where a
+// body item is a paragraph (string, or JSX when it has links) or a bulleted
+// list (array of strings).
 const LegalPage = ({ title, updated, intro, summary, sections }) => {
 	return (
 		<section className="terms-and-conditions section-gap">

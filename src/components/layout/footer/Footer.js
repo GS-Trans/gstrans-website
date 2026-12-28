@@ -108,6 +108,9 @@ Careers <span className="badge">New</span>
 						<li>
 							<Link href="/terms-and-conditions">Terms & Conditions</Link>
 						</li>
+						<li>
+							<Link href="/refund-and-cancellation-policy">Refund & Cancellation</Link>
+						</li>
 </ul>
 </div>
 </div>

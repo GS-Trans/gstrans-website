@@ -466,6 +466,18 @@ START: Theme Footer CSS
 		}
 		@media #{$sm, $xs} {
 			width: 100%;
+			ul {
+				flex-wrap: wrap;
+				gap: 4px 24px;
+				li {
+					margin-inline-end: 0;
+					padding-inline-end: 0;
+					white-space: nowrap;
+					&::before {
+						display: none;
+					}
+				}
+			}
 		}
 	}
 	@media #{$md, $sm, $xs} {
