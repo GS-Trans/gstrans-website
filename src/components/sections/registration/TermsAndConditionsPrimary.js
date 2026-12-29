@@ -28,7 +28,8 @@ const sections = [
 		body: [
 			"Please give the correct pickup and drop places, contact people, type and weight of goods, and vehicle. Wrong details can cause delay, a changed fare or cancellation.",
 			"You are responsible for having the documents your goods need, such as an invoice or e-way bill.",
-			"Share the OTP of a stop with your driver only after the goods are loaded or unloaded there. The driver may ask the receiver for their name and take a photo as proof of delivery.",
+			"Share the OTP of a stop with your driver only after the goods are loaded or unloaded there. The driver takes a photo of the goods at pickup and delivery and may ask who took them.",
+			"The sender and the receiver you name can follow the trip in our customer app. They do not see the price or your OTP.",
 		],
 	},
 	{
@@ -92,6 +93,7 @@ const sections = [
 				"Do not make false bookings, reviews or complaints, or misuse offers.",
 				"Do not try to break into, copy data from, or disturb our apps and website.",
 			],
+			"The emergency button in the customer app helps you to call 112 and to alert our team. It does not replace the police, the ambulance or the fire service.",
 			"We may limit or close an account for unsafe behaviour, fraud, false details, unpaid charges or breaking these terms. Where possible we will tell you why, and you may ask us to review the decision.",
 		],
 	},
@@ -146,7 +148,7 @@ const sections = [
 const TermsAndConditionsPrimary = () => (
 	<LegalPage
 		title="Terms & Conditions"
-		updated="December 28, 2026"
+		updated="December 29, 2026"
 		intro="These terms apply when you use the GS Trans customer app, driver app and website, run by Gamma Smart Trans Pvt Ltd. By creating an account, making a booking or accepting a trip, you agree to them."
 		summary="Give correct details, send only legal and well-packed goods, pay the agreed fare, treat people with respect, and contact us if something goes wrong."
 		sections={sections}

@@ -15,8 +15,8 @@ const sections = [
 		body: [
 			"You can cancel free of charge at any time until the goods are picked up. Open the trip in the GS Trans app and tap “Cancel booking”.",
 			"Pickup is the moment you give the driver your OTP after loading. On a Multi-Stop Trip, it is the first pickup.",
-			"There is one exception. If the driver has already waited at the pickup for longer than the free waiting time, you pay the driver for the extra time in cash. The app shows the amount before you confirm.",
-			"You pay for a trip only after pickup, so there is no fare to refund. If you used a promo code, you can use it again while the offer lasts.",
+			"There is one exception. If the driver has already waited at the pickup for longer than the free waiting time, you pay for the extra time. If you have already paid online, we keep that amount from your payment and return the rest. Otherwise you pay the driver in cash. The app shows the amount before you confirm.",
+			"If you have already paid the fare online, it goes back the way you paid. You do not need to ask. If you used a promo code, you can use it again while the offer lasts.",
 		],
 	},
 	{
@@ -113,7 +113,7 @@ const sections = [
 const RefundPolicyPrimary = () => (
 	<LegalPage
 		title="Refund & Cancellation Policy"
-		updated="December 28, 2026"
+		updated="December 29, 2026"
 		intro={
 			<>
 				This page explains how to cancel a GS Trans booking, what it costs, and

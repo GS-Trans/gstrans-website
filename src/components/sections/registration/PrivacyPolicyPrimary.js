@@ -9,15 +9,15 @@ const sections = [
 			"Customers:",
 			[
 				"Account details: your name, mobile number, email address if you give one, address and profile photo if you add one.",
-				"Booking details: pickup and drop places, sender and receiver names and phone numbers, type and weight of goods, vehicle type, time, fare and instructions.",
-				"Saved addresses and routes, ratings, reviews, chat messages and support requests.",
+				"Booking details: pickup and drop places, sender and receiver names and phone numbers, type and weight of goods, vehicle type, time, fare, instructions, and papers you add, such as an e-way bill or an insurance policy.",
+				"Saved addresses and routes, ratings, reviews, chat messages, support requests and emergency alerts.",
 			],
 			"Driver partners:",
 			[
 				"Name, mobile number, email address if given, and profile photo.",
 				"Driving licence, PAN, Aadhaar, vehicle registration, insurance and pollution certificate details, and the document photos you upload for verification.",
 				"Vehicle details, trips, earnings, ratings, and bank or UPI details for paying you.",
-				"Location when you open the app, are online or are on a trip, and proof of delivery such as a photo and the receiver's name.",
+				"Location while you are online or on a trip, photos of the goods at pickup and delivery with time and place, and the name of the person who took the goods.",
 			],
 			"Website visitors:",
 			[
@@ -32,8 +32,8 @@ const sections = [
 		id: "location",
 		title: "Location",
 		body: [
-			"Customer app: with your permission, we use your phone's location to fill in your pickup place and show places near you. You can refuse and type the address instead.",
-			"Driver app: we collect the driver's location when they open the app or are online, to offer nearby loads, and during a trip, to guide them and show progress to the customer. While the driver is online or on a trip, this continues even when the driver app is in the background, for example while Google Maps is open. The phone shows a notification or location indicator while this is happening.",
+			"Customer app: with your permission, we use your phone's location to fill in your pickup place and show places near you. You can refuse and type the address instead. If you alert our office with the emergency button, your location is sent along, so that we can help.",
+			"Driver app: we collect the driver's location while they are online, to offer nearby loads, and during a trip, to guide them, to show the customer, the sender and the receiver where the vehicle is, and to notice when a load stands still. While the driver is online or on a trip, this continues even when the driver app is in the background, for example while Google Maps is open. The phone shows a notification or location indicator while this is happening.",
 			"You can change location permission at any time in your phone's settings. A driver who turns it off may not be able to receive or complete trips.",
 		],
 	},
@@ -43,7 +43,7 @@ const sections = [
 		body: [
 			[
 				"Notifications: to tell you about bookings, trips and payments. You can turn them off.",
-				"Camera and photos: only when you choose to add a profile photo, a document or proof of delivery.",
+				"Camera and photos: only when you add a profile photo or a document, or when a driver takes a photo of the goods at pickup or delivery.",
 				"Microphone: only if you choose to speak instead of typing in a feature that offers it. Speech is turned into text by your phone's own speech service.",
 			],
 		],
@@ -71,7 +71,7 @@ const sections = [
 		body: [
 			"We do not sell your personal information. We share only what is needed, with:",
 			[
-				"The other people in a booking: the driver sees the customer, pickup and delivery details needed for the trip; the customer sees the driver's name, phone number, vehicle, rating and trip location.",
+				"The other people in a booking: the driver sees the customer, pickup and delivery details needed for the trip, and only the areas once the trip is over and paid, or a day later at the latest. The customer, the sender and the receiver see the driver's name, phone number, vehicle and trip location. The customer also sees the driver's rating.",
 				"Google: maps and address search, notifications, and the cloud servers that run our service.",
 				"MSG91: sending the OTP by SMS.",
 				"OpenStreetMap: finding the address of a place when needed.",
@@ -142,7 +142,7 @@ const sections = [
 const PrivacyPolicyPrimary = () => (
 	<LegalPage
 		title="Privacy Policy"
-		updated="December 28, 2026"
+		updated="December 29, 2026"
 		intro="This policy explains what personal information GS Trans, run by Gamma Smart Trans Pvt Ltd, collects when you use our customer app, driver app and website, why we need it, and the choices you have."
 		summary="We collect what we need to move your goods, pay drivers and keep everyone safe. We do not sell your personal information. You can ask us to show, correct or delete it."
 		sections={sections}
