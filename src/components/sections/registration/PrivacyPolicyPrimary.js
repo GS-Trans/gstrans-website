@@ -55,6 +55,7 @@ const sections = [
 			[
 				"To create your account and sign you in with a one-time password (OTP).",
 				"To calculate fares, find a driver, run the trip and show its progress.",
+				"To pass chat messages between customer and driver, each in the language they chose in the app.",
 				"To verify drivers, vehicles and documents.",
 				"To handle payments, driver earnings, refunds and invoices.",
 				"To answer questions, solve complaints and handle accidents, loss or damage.",
@@ -72,7 +73,7 @@ const sections = [
 			"We do not sell your personal information. We share only what is needed, with:",
 			[
 				"The other people in a booking: the driver sees the customer, pickup and delivery details needed for the trip, and only the areas once the trip is over and paid, or a day later at the latest. The customer, the sender and the receiver see the driver's name, phone number, vehicle and trip location. The customer also sees the driver's rating.",
-				"Google: maps and address search, notifications, and the cloud servers that run our service.",
+				"Google: maps and address search, notifications, translating chat messages between customer and driver, and the cloud servers that run our service.",
 				"MSG91: sending the OTP by SMS.",
 				"OpenStreetMap: finding the address of a place when needed.",
 				"Payment companies, such as PhonePe or Razorpay, when you use an online payment offered in the app. They handle your card or UPI details; we never receive your full card number or PIN.",
@@ -142,7 +143,7 @@ const sections = [
 const PrivacyPolicyPrimary = () => (
 	<LegalPage
 		title="Privacy Policy"
-		updated="December 29, 2026"
+		updated="December 30, 2026"
 		intro="This policy explains what personal information GS Trans, run by Gamma Smart Trans Pvt Ltd, collects when you use our customer app, driver app and website, why we need it, and the choices you have."
 		summary="We collect what we need to move your goods, pay drivers and keep everyone safe. We do not sell your personal information. You can ask us to show, correct or delete it."
 		sections={sections}
