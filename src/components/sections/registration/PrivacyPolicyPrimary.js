@@ -1,3 +1,4 @@
+import Link from "next/link";
 import LegalPage from "./LegalPage";
 
 const sections = [
@@ -112,7 +113,13 @@ const sections = [
 				"Stop using information you agreed to share earlier.",
 				"Record a person who can use these rights for you if you die or cannot act.",
 			],
-			"To delete your account, email or call us from your registered details using the contact information below. We will confirm it is you, finish any open booking or payment, and then delete the information we are not required to keep.",
+			<>
+				To delete your account, tap “Delete account” in the app under Profile,
+				Settings, or email or call us using the contact information below. We
+				will confirm it is you, finish any open booking or payment, and then
+				delete the information we are not required to keep. Read more on{" "}
+				<Link href="/delete-account">Delete Your Account</Link>.
+			</>,
 			"If you are not satisfied with our answer, you may complain to the Data Protection Board of India where the law provides for it.",
 		],
 	},

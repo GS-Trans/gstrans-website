@@ -148,6 +148,9 @@ const Footer2 = () => {
 										<li>
 											<Link href="/refund-and-cancellation-policy">Refund & Cancellation</Link>
 										</li>
+										<li>
+											<Link href="/delete-account">Delete Account</Link>
+										</li>
 									</ul>
 								</div>
 							</div>
