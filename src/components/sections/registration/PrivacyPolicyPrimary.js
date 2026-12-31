@@ -15,7 +15,7 @@ const sections = [
 			"Driver partners:",
 			[
 				"Name, mobile number, email address if given, and profile photo.",
-				"Driving licence, PAN, Aadhaar, vehicle registration, insurance and pollution certificate details, and the document photos you upload for verification.",
+				"Driving licence, PAN, Aadhaar, vehicle registration, insurance and pollution certificate details, and the document photos you upload for verification. Please don't upload an Aadhaar card in place of another paper.",
 				"Vehicle details, trips, earnings, ratings, and bank or UPI details for paying you.",
 				"Location while you are online or on a trip, photos of the goods at pickup and delivery with time and place, and the name of the person who took the goods.",
 			],
@@ -73,7 +73,7 @@ const sections = [
 			"We do not sell your personal information. We share only what is needed, with:",
 			[
 				"The other people in a booking: the driver sees the customer, pickup and delivery details needed for the trip, and only the areas once the trip is over and paid, or a day later at the latest. The customer, the sender and the receiver see the driver's name, phone number, vehicle and trip location. The customer also sees the driver's rating.",
-				"Google: maps and address search, notifications, translating chat messages between customer and driver, and the cloud servers that run our service.",
+				"Google: maps and address search, notifications, translating chat messages between customer and driver, reading the driver and vehicle papers that drivers upload, except Aadhaar cards, so that our team can check them faster, and the cloud servers that run our service.",
 				"MSG91: sending the OTP by SMS.",
 				"OpenStreetMap: finding the address of a place when needed.",
 				"Payment companies, such as PhonePe or Razorpay, when you use an online payment offered in the app. They handle your card or UPI details; we never receive your full card number or PIN.",
@@ -143,7 +143,7 @@ const sections = [
 const PrivacyPolicyPrimary = () => (
 	<LegalPage
 		title="Privacy Policy"
-		updated="December 30, 2026"
+		updated="December 31, 2026"
 		intro="This policy explains what personal information GS Trans, run by Gamma Smart Trans Pvt Ltd, collects when you use our customer app, driver app and website, why we need it, and the choices you have."
 		summary="We collect what we need to move your goods, pay drivers and keep everyone safe. We do not sell your personal information. You can ask us to show, correct or delete it."
 		sections={sections}
