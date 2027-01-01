@@ -20,6 +20,11 @@ const sections = [
 				"Vehicle details, trips, earnings, ratings, and bank or UPI details for paying you.",
 				"Location while you are online or on a trip, photos of the goods at pickup and delivery with time and place, and the name of the person who took the goods.",
 			],
+			"Vehicle owners, who have vehicles that other people drive:",
+			[
+				"Name, mobile number, the details and papers of each vehicle, and bank or UPI details for paying them.",
+				"The mobile numbers of the drivers they ask to drive for them. A driver we ask in this way can say no, and then the owner learns only that.",
+			],
 			"Website visitors:",
 			[
 				"What you type in our contact and job application forms.",
@@ -74,6 +79,7 @@ const sections = [
 			"We do not sell your personal information. We share only what is needed, with:",
 			[
 				"The other people in a booking: the driver sees the customer, pickup and delivery details needed for the trip, and only the areas once the trip is over and paid, or a day later at the latest. The customer, the sender and the receiver see the driver's name, phone number, vehicle and trip location. The customer also sees the driver's rating.",
+				"A vehicle owner, when a driver has agreed in the app to drive for them: the owner sees the driver's name, phone number and whether we have checked the driving licence, whether the vehicle is online or on a trip and where it is, and the areas, time and earnings of its trips. The money of these trips is paid to the owner. The driver sees the owner's name and phone number. The owner does not see the customer's details, or the driver's own papers. This ends when the driver stops driving for the owner, which the driver can do in the app at any time except during a trip. The owner keeps the list of past trips.",
 				"Google: maps and address search, notifications, translating chat messages between customer and driver, and the cloud servers that run our service.",
 				"MSG91: sending the OTP by SMS.",
 				"OpenStreetMap: finding the address of a place when needed.",
@@ -150,7 +156,7 @@ const sections = [
 const PrivacyPolicyPrimary = () => (
 	<LegalPage
 		title="Privacy Policy"
-		updated="December 31, 2026"
+		updated="January 1, 2027"
 		intro="This policy explains what personal information GS Trans, run by Gamma Smart Trans Pvt Ltd, collects when you use our customer app, driver app and website, why we need it, and the choices you have."
 		summary="We collect what we need to move your goods, pay drivers and keep everyone safe. We do not sell your personal information. You can ask us to show, correct or delete it."
 		sections={sections}
